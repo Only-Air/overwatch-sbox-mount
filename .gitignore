@@ -1,0 +1,28 @@
+# s&box / build output
+.bin/
+bin/
+obj/
+.sbox/
+*.user
+*.slnx
+*.generated.*
+
+# converted game content - never commit this
+out/
+maps/
+content/
+Assets/
+*.obj
+*.bones.json
+*.skin.bin
+*.anim.bin
+*.owmdl
+*.owmat
+*.owmap
+*.map.json
+*.matmap.json
+*.vmdl_c
+*.vmat_c
+*.vtex_c
+*.png
+!shots/*.png

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Editor": {
+      "commandName": "Executable",
+      "executablePath": "../../../../../../../../../Program Files (x86)/Steam/steamapps/common/sbox/sbox-dev.exe",
+      "commandLineArgs": "-project \u0022C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\ow-mount\\mount-package\\overwatch\\overwatch.sbproj\u0022",
+      "workingDirectory": "$(MSBuildProjectDirectory)"
+    }
+  }
+}
